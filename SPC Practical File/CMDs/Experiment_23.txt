@@ -1,0 +1,7 @@
+REM Experiment_23: Find duplicate elements in an array
+REM Compile (requires GCC):
+gcc Experiment_23.c -o Experiment_23
+REM Run on Windows:
+Experiment_23.exe
+REM Run on Linux/macOS:
+./Experiment_23

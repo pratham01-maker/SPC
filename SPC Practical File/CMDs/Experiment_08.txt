@@ -1,0 +1,7 @@
+REM Experiment_08: Ternary maximum and type casting
+REM Compile (requires GCC):
+gcc Experiment_08.c -o Experiment_08
+REM Run on Windows:
+Experiment_08.exe
+REM Run on Linux/macOS:
+./Experiment_08

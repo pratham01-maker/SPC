@@ -1,0 +1,7 @@
+REM Experiment_24: Multiply two matrices
+REM Compile (requires GCC):
+gcc Experiment_24.c -o Experiment_24
+REM Run on Windows:
+Experiment_24.exe
+REM Run on Linux/macOS:
+./Experiment_24

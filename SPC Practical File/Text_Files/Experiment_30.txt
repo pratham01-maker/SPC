@@ -1,0 +1,15 @@
+Experiment_30: Menu-driven string library functions
+
+#include <stdio.h>
+#include <string.h>
+int main(void) {
+    char first[50]="Hello", second[20]=" C";
+    char copy[50];
+    printf("Length of first = %zu\n",strlen(first));
+    strcpy(copy,first);
+    printf("Copied string = %s\n",copy);
+    strcat(copy,second);
+    printf("After concatenation = %s\n",copy);
+    printf("Compare Hello and Hello = %d\n",strcmp(first,"Hello"));
+    return 0;
+}

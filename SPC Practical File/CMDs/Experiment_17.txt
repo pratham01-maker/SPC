@@ -1,0 +1,7 @@
+REM Experiment_17: Multiplication table pattern
+REM Compile (requires GCC):
+gcc Experiment_17.c -o Experiment_17
+REM Run on Windows:
+Experiment_17.exe
+REM Run on Linux/macOS:
+./Experiment_17

@@ -1,0 +1,17 @@
+Experiment_13: Count digits and reverse a number
+
+#include <stdio.h>
+int main(void) {
+    int n, temp, count=0, reverse=0;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+    temp=n;
+    if (temp==0) count=1;
+    while (temp!=0) {
+        int digit=temp%10;
+        reverse=reverse*10+digit;
+        count++; temp/=10;
+    }
+    printf("Digits = %d\nReverse = %d\n", count, reverse);
+    return 0;
+}

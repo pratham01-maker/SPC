@@ -1,0 +1,16 @@
+Experiment_23: Find duplicate elements in an array
+
+#include <stdio.h>
+int main(void) {
+    int a[]={2,5,3,2,8,5,9,2}, n=8;
+    printf("Duplicate values: ");
+    for(int i=0;i<n;i++){
+        int seen=0;
+        for(int k=0;k<i;k++) if(a[k]==a[i]) seen=1;
+        if(seen) continue;
+        for(int j=i+1;j<n;j++)
+            if(a[i]==a[j]) { printf("%d ",a[i]); break; }
+    }
+    printf("\n");
+    return 0;
+}

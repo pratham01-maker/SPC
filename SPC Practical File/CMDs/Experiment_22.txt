@@ -1,0 +1,7 @@
+REM Experiment_22: Student marks array and matrix addition
+REM Compile (requires GCC):
+gcc Experiment_22.c -o Experiment_22
+REM Run on Windows:
+Experiment_22.exe
+REM Run on Linux/macOS:
+./Experiment_22

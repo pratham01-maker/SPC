@@ -1,0 +1,7 @@
+REM Experiment_20: Functions: factorial, prime and swap
+REM Compile (requires GCC):
+gcc Experiment_20.c -o Experiment_20
+REM Run on Windows:
+Experiment_20.exe
+REM Run on Linux/macOS:
+./Experiment_20

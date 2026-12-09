@@ -1,0 +1,7 @@
+REM Experiment_14: Fibonacci series
+REM Compile (requires GCC):
+gcc Experiment_14.c -o Experiment_14
+REM Run on Windows:
+Experiment_14.exe
+REM Run on Linux/macOS:
+./Experiment_14

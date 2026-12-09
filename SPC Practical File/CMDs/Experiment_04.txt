@@ -1,0 +1,7 @@
+REM Experiment_04: Input name, age and subject marks
+REM Compile (requires GCC):
+gcc Experiment_04.c -o Experiment_04
+REM Run on Windows:
+Experiment_04.exe
+REM Run on Linux/macOS:
+./Experiment_04

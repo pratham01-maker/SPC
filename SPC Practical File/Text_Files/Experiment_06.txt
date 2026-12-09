@@ -1,0 +1,21 @@
+Experiment_06: Data types, modifiers and sizeof()
+
+#include <stdio.h>
+int main(void) {
+    int a = 10;
+    short int b = 5;
+    long int c = 100000L;
+    unsigned int d = 20U;
+    float x = 2.5f;
+    double y = 3.14159;
+    char ch = 'C';
+    printf("int: %zu bytes\n", sizeof(a));
+    printf("short: %zu bytes\n", sizeof(b));
+    printf("long: %zu bytes\n", sizeof(c));
+    printf("unsigned: %zu bytes\n", sizeof(d));
+    printf("float: %zu bytes\n", sizeof(x));
+    printf("double: %zu bytes\n", sizeof(y));
+    printf("char: %zu byte\n", sizeof(ch));
+    printf("a + b = %d\n", a+b);
+    return 0;
+}

@@ -1,0 +1,7 @@
+REM Experiment_06: Data types, modifiers and sizeof()
+REM Compile (requires GCC):
+gcc Experiment_06.c -o Experiment_06
+REM Run on Windows:
+Experiment_06.exe
+REM Run on Linux/macOS:
+./Experiment_06

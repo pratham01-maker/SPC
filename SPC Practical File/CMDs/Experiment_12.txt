@@ -1,0 +1,7 @@
+REM Experiment_12: Armstrong number using for loop
+REM Compile (requires GCC):
+gcc Experiment_12.c -o Experiment_12
+REM Run on Windows:
+Experiment_12.exe
+REM Run on Linux/macOS:
+./Experiment_12

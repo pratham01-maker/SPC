@@ -1,0 +1,7 @@
+REM Experiment_05: Variables, constants and scope
+REM Compile (requires GCC):
+gcc Experiment_05.c -o Experiment_05
+REM Run on Windows:
+Experiment_05.exe
+REM Run on Linux/macOS:
+./Experiment_05

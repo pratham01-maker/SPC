@@ -1,0 +1,10 @@
+Experiment_28: Add two complex numbers using structures
+
+#include <stdio.h>
+struct Complex { float real, imag; };
+int main(void) {
+    struct Complex a={3,4}, b={2,5}, sum;
+    sum.real=a.real+b.real; sum.imag=a.imag+b.imag;
+    printf("Sum = %.1f + %.1fi\n",sum.real,sum.imag);
+    return 0;
+}

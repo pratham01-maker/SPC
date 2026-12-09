@@ -1,0 +1,7 @@
+REM Experiment_02: Basic C program, comments and main()
+REM Compile (requires GCC):
+gcc Experiment_02.c -o Experiment_02
+REM Run on Windows:
+Experiment_02.exe
+REM Run on Linux/macOS:
+./Experiment_02

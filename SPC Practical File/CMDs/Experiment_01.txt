@@ -1,0 +1,7 @@
+REM Experiment_01: Install C compiler and run Hello World
+REM Compile (requires GCC):
+gcc Experiment_01.c -o Experiment_01
+REM Run on Windows:
+Experiment_01.exe
+REM Run on Linux/macOS:
+./Experiment_01

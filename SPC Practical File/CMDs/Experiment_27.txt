@@ -1,0 +1,7 @@
+REM Experiment_27: Add two distances in feet and inches
+REM Compile (requires GCC):
+gcc Experiment_27.c -o Experiment_27
+REM Run on Windows:
+Experiment_27.exe
+REM Run on Linux/macOS:
+./Experiment_27

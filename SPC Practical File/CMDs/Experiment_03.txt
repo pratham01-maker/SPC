@@ -1,0 +1,7 @@
+REM Experiment_03: Macros and preprocessor directives
+REM Compile (requires GCC):
+gcc Experiment_03.c -o Experiment_03
+REM Run on Windows:
+Experiment_03.exe
+REM Run on Linux/macOS:
+./Experiment_03

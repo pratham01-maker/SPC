@@ -1,0 +1,13 @@
+Experiment_05: Variables, constants and scope
+
+#include <stdio.h>
+#define COLLEGE "Chitkara University"
+int main(void) {
+    int age = 19;
+    float cgpa = 8.4f;
+    char section = 'A';
+    const int year = 2026;
+    printf("College: %s\nAge: %d\nCGPA: %.1f\nSection: %c\nYear: %d\n",
+           COLLEGE, age, cgpa, section, year);
+    return 0;
+}

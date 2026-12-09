@@ -1,0 +1,7 @@
+REM Experiment_11: Sum of first n natural numbers using while
+REM Compile (requires GCC):
+gcc Experiment_11.c -o Experiment_11
+REM Run on Windows:
+Experiment_11.exe
+REM Run on Linux/macOS:
+./Experiment_11

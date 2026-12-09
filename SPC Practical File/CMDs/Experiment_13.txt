@@ -1,0 +1,7 @@
+REM Experiment_13: Count digits and reverse a number
+REM Compile (requires GCC):
+gcc Experiment_13.c -o Experiment_13
+REM Run on Windows:
+Experiment_13.exe
+REM Run on Linux/macOS:
+./Experiment_13

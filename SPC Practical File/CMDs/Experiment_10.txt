@@ -1,0 +1,7 @@
+REM Experiment_10: Grade calculator using if-else and switch
+REM Compile (requires GCC):
+gcc Experiment_10.c -o Experiment_10
+REM Run on Windows:
+Experiment_10.exe
+REM Run on Linux/macOS:
+./Experiment_10

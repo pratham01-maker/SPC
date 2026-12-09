@@ -1,0 +1,7 @@
+REM Experiment_30: Menu-driven string library functions
+REM Compile (requires GCC):
+gcc Experiment_30.c -o Experiment_30
+REM Run on Windows:
+Experiment_30.exe
+REM Run on Linux/macOS:
+./Experiment_30

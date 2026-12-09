@@ -1,0 +1,7 @@
+REM Experiment_21: Storage classes: auto, static, register, extern
+REM Compile (requires GCC):
+gcc Experiment_21.c -o Experiment_21
+REM Run on Windows:
+Experiment_21.exe
+REM Run on Linux/macOS:
+./Experiment_21

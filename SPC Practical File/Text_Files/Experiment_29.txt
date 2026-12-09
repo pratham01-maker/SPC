@@ -1,0 +1,15 @@
+Experiment_29: Employee records: array of structures and nested arrays
+
+#include <stdio.h>
+struct Employee { int id; char name[20]; float salary; int scores[3]; };
+int main(void) {
+    struct Employee e[5]={
+      {1,"Aman",30000,{80,85,90}},{2,"Riya",32000,{88,90,92}},
+      {3,"Karan",28000,{75,78,80}},{4,"Neha",35000,{90,92,94}},
+      {5,"Raj",31000,{82,84,86}}
+    };
+    for(int i=0;i<5;i++)
+      printf("%d %-6s Salary=%.0f Scores=%d,%d,%d\n",
+       e[i].id,e[i].name,e[i].salary,e[i].scores[0],e[i].scores[1],e[i].scores[2]);
+    return 0;
+}

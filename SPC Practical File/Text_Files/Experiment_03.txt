@@ -1,0 +1,11 @@
+Experiment_03: Macros and preprocessor directives
+
+#include <stdio.h>
+#define PI 3.14159
+#define SQUARE(x) ((x) * (x))
+int main(void) {
+    int r = 5;
+    printf("PI = %.5f\n", PI);
+    printf("Square of %d = %d\n", r, SQUARE(r));
+    return 0;
+}

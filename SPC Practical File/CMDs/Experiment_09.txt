@@ -1,0 +1,7 @@
+REM Experiment_09: Evaluate mathematical equations
+REM Compile (requires GCC):
+gcc Experiment_09.c -o Experiment_09
+REM Run on Windows:
+Experiment_09.exe
+REM Run on Linux/macOS:
+./Experiment_09

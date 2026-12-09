@@ -1,0 +1,7 @@
+REM Experiment_18: Fibonacci, sum of evens and loop controls
+REM Compile (requires GCC):
+gcc Experiment_18.c -o Experiment_18
+REM Run on Windows:
+Experiment_18.exe
+REM Run on Linux/macOS:
+./Experiment_18

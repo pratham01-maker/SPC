@@ -1,0 +1,7 @@
+REM Experiment_15: Switch-case: vowel/consonant and sign
+REM Compile (requires GCC):
+gcc Experiment_15.c -o Experiment_15
+REM Run on Windows:
+Experiment_15.exe
+REM Run on Linux/macOS:
+./Experiment_15

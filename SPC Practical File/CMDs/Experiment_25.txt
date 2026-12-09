@@ -1,0 +1,7 @@
+REM Experiment_25: Transpose of a matrix
+REM Compile (requires GCC):
+gcc Experiment_25.c -o Experiment_25
+REM Run on Windows:
+Experiment_25.exe
+REM Run on Linux/macOS:
+./Experiment_25

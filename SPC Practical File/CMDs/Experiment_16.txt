@@ -1,0 +1,7 @@
+REM Experiment_16: Print star triangle patterns
+REM Compile (requires GCC):
+gcc Experiment_16.c -o Experiment_16
+REM Run on Windows:
+Experiment_16.exe
+REM Run on Linux/macOS:
+./Experiment_16

@@ -1,0 +1,14 @@
+Experiment_08: Ternary maximum and type casting
+
+#include <stdio.h>
+int main(void) {
+    int a = 12, b = 27, c = 19;
+    int max = (a>b) ? ((a>c)?a:c) : ((b>c)?b:c);
+    float value = 9.75f;
+    int whole = (int)value;
+    char letter = (char)('A' + 1);
+    printf("Maximum = %d\n", max);
+    printf("Float = %.2f, cast to int = %d\n", value, whole);
+    printf("Character after casting = %c\n", letter);
+    return 0;
+}

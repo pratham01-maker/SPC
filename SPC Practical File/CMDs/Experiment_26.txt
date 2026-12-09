@@ -1,0 +1,7 @@
+REM Experiment_26: Student details using array of structures
+REM Compile (requires GCC):
+gcc Experiment_26.c -o Experiment_26
+REM Run on Windows:
+Experiment_26.exe
+REM Run on Linux/macOS:
+./Experiment_26

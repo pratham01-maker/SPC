@@ -1,0 +1,7 @@
+REM Experiment_29: Employee records: array of structures and nested arrays
+REM Compile (requires GCC):
+gcc Experiment_29.c -o Experiment_29
+REM Run on Windows:
+Experiment_29.exe
+REM Run on Linux/macOS:
+./Experiment_29

@@ -1,0 +1,7 @@
+REM Experiment_19: Prime numbers between intervals using function
+REM Compile (requires GCC):
+gcc Experiment_19.c -o Experiment_19
+REM Run on Windows:
+Experiment_19.exe
+REM Run on Linux/macOS:
+./Experiment_19

@@ -1,0 +1,7 @@
+REM Experiment_07: Operators in C
+REM Compile (requires GCC):
+gcc Experiment_07.c -o Experiment_07
+REM Run on Windows:
+Experiment_07.exe
+REM Run on Linux/macOS:
+./Experiment_07
